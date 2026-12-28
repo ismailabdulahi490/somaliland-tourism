@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Somaliland Tourism Website Logo">
+  <defs>
+    <clipPath id="emblem">
+      <rect x="4" y="4" width="56" height="56" rx="14"/>
+    </clipPath>
+  </defs>
+
+  <!-- Outer rounded badge -->
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="#0a4d2c"/>
+
+  <g clip-path="url(#emblem)">
+    <!-- Deep green sky -->
+    <rect x="4" y="4" width="56" height="32" fill="#0a4d2c"/>
+
+    <!-- White 5-point star -->
+    <polygon points="18,12 19.3,16 23.5,16 20.1,18.4 21.4,22.4 18,20 14.6,22.4 15.9,18.4 12.5,16 16.7,16" fill="#ffffff"/>
+
+    <!-- Rising sun behind the mountain -->
+    <circle cx="44" cy="24" r="6" fill="#ffffff" opacity="0.9"/>
+
+    <!-- Two bold Somaliland mountain peaks in crisp white -->
+    <path d="M4 42 L18 24 L27 34 L38 20 L52 36 L60 28 L60 46 L4 46 Z" fill="#ffffff"/>
+
+    <!-- Deep green foothills & winding travel road -->
+    <path d="M4 43 Q22 36 38 42 T60 40 L60 60 L4 60 Z" fill="#073b21"/>
+    <path d="M29 60 Q31 48 39 42 Q35 49 36 60 Z" fill="#ffffff" opacity="0.85"/>
+
+    <!-- Thin red horizon ribbon at the base -->
+    <rect x="4" y="55" width="56" height="5" fill="#ce1126"/>
+  </g>
+
+  <rect x="4" y="4" width="56" height="56" rx="14" fill="none" stroke="#ffffff" stroke-width="1.5" opacity="0.35"/>
+</svg>
